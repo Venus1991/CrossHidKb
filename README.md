@@ -129,7 +129,6 @@ Keyboard and mouse events are captured by low-level global hooks (`WH_KEYBOARD_L
 ├── ConfigForm.cs       可视化配置界面 / Config UI
 ├── CrossHidKb.csproj   .NET 10 工程文件 / Project file
 ├── app.ico             程序图标 / App icon
-├── run.bat             快速启动脚本 / Quick launch script
 └── tools/
     └── gen-icon.ps1    重新生成图标 / Regenerate icon
 ```
