@@ -1,0 +1,14 @@
+# 构建产物
+bin/
+obj/
+publish/
+publish-single/
+*.user
+*.suo
+
+# 运行时生成
+crosshid.config.json
+
+# 测试/临时副本
+_test*/
+_net*/
